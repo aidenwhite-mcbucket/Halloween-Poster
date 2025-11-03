@@ -1,0 +1,31 @@
+body {
+  background: linear-gradient(180deg, #0d0d0d, #301934);
+  color: orange;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-family: 'Nosifer', cursive;
+  color: #ff6600;
+  text-shadow: 0 0 15px #ff3300;
+  letter-spacing: 3px;
+}
+.poster {
+  border: 4px solid orange;
+  padding: 20px;
+  margin: 40px auto;
+  width: 60%;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 20px orange;
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+
